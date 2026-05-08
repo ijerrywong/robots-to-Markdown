@@ -4,7 +4,7 @@
 
 | 项 | 值 |
 |---|---|
-| 项目根目录 | `/Users/jerry/Projects/wechat-to-obsidian/` |
+| 项目根目录 | `universal-clipper/` |
 | 脚本路径 | `scripts/fetch-url.js` |
 | 缓存目录 | `clippings/` |
 | Skill 路径 | `skill/universal-clipper.md` |
@@ -70,7 +70,7 @@ clippings/
   "mcpServers": {
     "universal-clipper": {
       "command": "node",
-      "args": ["/Users/jerry/Projects/wechat-to-obsidian/scripts/mcp-server.mjs"]
+      "args": ["/path/to/universal-clipper/scripts/mcp-server.mjs"]
     }
   }
 }
@@ -92,6 +92,8 @@ MCP 服务器暴露三个工具供 Claude Desktop 调用：
 | `fetch_url(url)` | 抓取反爬网页，返回 Markdown 内容 |
 | `list_clippings()` | 列出缓存目录中的所有文件 |
 | `read_clipping(name)` | 读取指定缓存文件内容 |
+
+## 反爬检测信号
 
 ### 文本关键词（任一触发）
 

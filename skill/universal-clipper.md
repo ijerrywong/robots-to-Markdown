@@ -14,9 +14,9 @@ description: >
 
 ## 核心约定
 
-- **项目路径**: `/Users/jerry/Projects/wechat-to-obsidian/`
-- **脚本路径**: `/Users/jerry/Projects/wechat-to-obsidian/scripts/fetch-url.js`
-- **缓存目录**: `/Users/jerry/Projects/wechat-to-obsidian/clippings/`
+- **项目路径**: `/path/to/universal-clipper/`
+- **脚本路径**: `/path/to/universal-clipper/scripts/fetch-url.js`
+- **缓存目录**: `/path/to/universal-clipper/clippings/`
 - **文件命名**: `{prefix}-YYYY-MM-DD-{title}.md`
   - 微信文章: `wechat-YYYY-MM-DD-标题.md`
   - 其他网站: `{域名-化}-YYYY-MM-DD-标题.md`
@@ -39,7 +39,7 @@ description: >
 
 3. **失败时调用自动化脚本**
    ```bash
-   node /Users/jerry/Projects/wechat-to-obsidian/scripts/fetch-url.js "<url>" --cache-dir /Users/jerry/Projects/wechat-to-obsidian/clippings
+   node /path/to/universal-clipper/scripts/fetch-url.js "<url>" --cache-dir /path/to/universal-clipper/clippings
    ```
    - 脚本使用真实浏览器打开链接，绕过反爬
    - 成功时脚本输出文件路径到 stdout，AI 捕获后用 Read 工具读取
@@ -66,9 +66,9 @@ description: >
 按文件名/日期在缓存目录搜索：
 
 ```bash
-ls /Users/jerry/Projects/wechat-to-obsidian/clippings/ | grep "关键词"
+ls /path/to/universal-clipper/clippings/ | grep "关键词"
 # 或按日期范围
-ls /Users/jerry/Projects/wechat-to-obsidian/clippings/wechat-2026-05-*.md
+ls /path/to/universal-clipper/clippings/wechat-2026-05-*.md
 ```
 
 ### 场景 C: 用户要批量处理多篇
@@ -92,9 +92,9 @@ ls /Users/jerry/Projects/wechat-to-obsidian/clippings/wechat-2026-05-*.md
 | 操作 | 工具 |
 |---|---|
 | 试抓链接 | WebFetch |
-| 调用自动化脚本 | Bash (`node /Users/jerry/Projects/wechat-to-obsidian/scripts/fetch-url.js` ...) |
-| 列缓存目录 | Bash (`ls -t /Users/jerry/Projects/wechat-to-obsidian/clippings/`) |
-| 找最新文件 | Bash (`ls -t /Users/jerry/Projects/wechat-to-obsidian/clippings/*.md \| head -1`) |
-| 按关键词搜文件名 | Bash (`ls /Users/jerry/Projects/wechat-to-obsidian/clippings/ \| grep`) |
+| 调用自动化脚本 | Bash (`node /path/to/universal-clipper/scripts/fetch-url.js` ...) |
+| 列缓存目录 | Bash (`ls -t /path/to/universal-clipper/clippings/`) |
+| 找最新文件 | Bash (`ls -t /path/to/universal-clipper/clippings/*.md \| head -1`) |
+| 按关键词搜文件名 | Bash (`ls /path/to/universal-clipper/clippings/ \| grep`) |
 | 读取 md 文件 | Read |
 | 在多个文件里搜内容 | Grep |

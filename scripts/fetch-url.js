@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * fetch-url.js — Playwright + Safari 自动化抓取反爬网页
+ * fetch-url.js — Playwright + WebKit 自动化抓取反爬网页
  *
  * 用法:
  *   node scripts/fetch-url.js <url> [options]

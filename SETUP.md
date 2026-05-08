@@ -9,7 +9,7 @@
 ## 第一步：安装依赖
 
 ```bash
-cd /Users/jerry/Projects/wechat-to-obsidian
+cd universal-clipper
 npm install
 npx playwright install webkit
 ```
@@ -45,7 +45,7 @@ cp skill/universal-clipper.md ~/.claude/skills/universal-clipper/SKILL.md
   "mcpServers": {
     "universal-clipper": {
       "command": "node",
-      "args": ["/Users/jerry/Projects/wechat-to-obsidian/scripts/mcp-server.mjs"]
+      "args": ["/path/to/universal-clipper/scripts/mcp-server.mjs"]
     }
   }
 }
