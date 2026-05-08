@@ -1,0 +1,17 @@
+{
+  "name": "universal-clipper",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Playwright + Safari 自动化抓取反爬网页, 转为 Markdown 缓存",
+  "scripts": {
+    "fetch": "node scripts/fetch-url.js",
+    "install-browser": "npx playwright install webkit",
+    "test": "node scripts/fetch-url.js https://example.com --dry-run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@mozilla/readability": "^0.6.0",
+    "playwright": "^1.59.0",
+    "turndown": "^7.2.4"
+  }
+}
